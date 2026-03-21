@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-agent"
+version = "0.1.0"
+description = "A 股监控 & 模拟交易系统"
+requires-python = ">=3.10"
+dependencies = [
+    "akshare>=1.12.0",
+    "requests>=2.28.0",
+    "schedule>=1.2.0",
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+trading-agent = "trading_agent.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

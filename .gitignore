@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Runtime generated files
+data/
+watchlist.csv
+
+# Local lib (use venv instead)
+trading_agent/lib/
+
+# Secrets
+secrets/
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
